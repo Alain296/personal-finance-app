@@ -1,0 +1,44 @@
+:root {
+  --bg-main: #f8f4f0;
+  --sidebar: #1a1a2e;
+  --text: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, sans-serif;
+  background: var(--bg-main);
+  color: var(--text);
+}
+
+a {
+  color: #4338ca;
+}
+
+.btn-dark {
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.green {
+  color: #0f9d58;
+}
+
+.red {
+  color: #dc2626;
+}
